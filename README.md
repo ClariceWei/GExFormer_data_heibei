@@ -1,14 +1,16 @@
-# GExFormer_data_heibei
-Dataset for GExFormer: Cattle gene expression prediction dataset (Hebei cattle)
 
-This repository stores the raw sequence data of Hebei cattle used in the GExFormer model.
-The model code repository is here: https://github.com/ClariceWei/GExFormer
-
-## Dataset Description
-This dataset contains gene sequence files for Hebei cattle, which are used to train and validate the GExFormer model for gene expression prediction.
-Each file corresponds to one gene (ENSBTAG ID), saved as plain text format.
+### File descriptions
+1. **GTEx1239**
+    - `CattleGTEx1239_genotype.vcf.gz`: Genotype variant file
+    - `CattleGTEx1239_TPM.txt`: Gene expression TPM matrix
+2. **GTEx563**
+    - `CattleGTEx563_genotype.vcf.gz`: Genotype variant file
+    - `CattleGTEx563_TPM.txt`: Gene expression TPM matrix
+3. **Hebei649 (Hebei Holstein cohort)**
+    - `Hebei649_200genes_raw_TPM.xlsx`: Raw expression TPM table for 200 genes
+    - `seq-196608/`: Sequence input files for each gene, one zip archive per gene, named by Ensembl cattle gene ID (`ENSBTAG`)
 
 ## Usage
-1. Clone the model repository:
+1. Install Git LFS before cloning:
 ```bash
-git clone https://github.com/ClariceWei/GExFormer.git
+git lfs install
